@@ -1,0 +1,6 @@
+# Kodnest Careers - Full Docker Compose (services, DB, Redis, gateway)
+
+version: "3.8"
+
+services:
+  # Placeholder - define all services here

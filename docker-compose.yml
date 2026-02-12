@@ -1,0 +1,7 @@
+# Kodnest Careers - Root Docker Compose
+# See docker/ for full service definitions
+
+version: "3.8"
+
+services:
+  # Placeholder - extend from docker/docker-compose.yml
